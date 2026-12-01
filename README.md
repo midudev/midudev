@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/0JdJ5YtI3ac' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/0JdJ5YtI3ac/mqdefault.jpg' alt='Describe tu stack en una frase y tu IA te dibuja toda tu arquitectura 🤯  ¿Cómo? Con la skill de Sta' />
+</a>
 <a href='https://youtu.be/XAxDTp17aOU' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/XAxDTp17aOU/mqdefault.jpg' alt='10 cursos GRATIS para aprender Inteligencia Artificial.  Y 5 de ellos están en español 🇪🇸  Hay cur' />
 </a>
 <a href='https://youtu.be/7NYOSrBkd7U' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/7NYOSrBkd7U/mqdefault.jpg' alt='¡GTA VI para PC es una realidad! 🤯 Pero no es oficial de Rockstar...  Varios programadores han cons' />
-</a>
-<a href='https://youtu.be/LgUdabOpwaE' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/LgUdabOpwaE/mqdefault.jpg' alt='Probando Gemini 4 Neon para controlar mi servidor' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
