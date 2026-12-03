@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
-<a href='https://youtu.be/GXpm9qKXmRs' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/GXpm9qKXmRs/mqdefault.jpg' alt='Una IA encontró un error en la criptografía del futuro' />
+<a href='https://youtu.be/ySEUHIpCL-w' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/ySEUHIpCL-w/mqdefault.jpg' alt='¡Amazon lanza su propio modelo de IA de pesos abiertos para programar! Se llama Ergo 1.0  Tiene 1 bi' />
 </a>
-<a href='https://youtu.be/hccwUlGvhm0' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/hccwUlGvhm0/mqdefault.jpg' alt='¿Google banea tu cuenta por usar mal Antigravity? Qué pasó y qué evitar' />
+<a href='https://youtu.be/ZKiBM46soUg' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/ZKiBM46soUg/mqdefault.jpg' alt='El supuesto sabotaje de Claude' />
 </a>
-<a href='https://youtu.be/0JdJ5YtI3ac' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/0JdJ5YtI3ac/mqdefault.jpg' alt='Describe tu stack en una frase y tu IA te dibuja toda tu arquitectura 🤯  ¿Cómo? Con la skill de Sta' />
+<a href='https://youtu.be/x_x_mFskzm0' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/x_x_mFskzm0/mqdefault.jpg' alt='¿Quién revisa el código que escribe la IA?' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
