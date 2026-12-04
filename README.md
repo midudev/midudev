@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/4Zri63nURCs' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/4Zri63nURCs/mqdefault.jpg' alt='Revisar el código con IA está mal (¿o no?)' />
+</a>
 <a href='https://youtu.be/ySEUHIpCL-w' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/ySEUHIpCL-w/mqdefault.jpg' alt='¡Amazon lanza su propio modelo de IA de pesos abiertos para programar! Se llama Ergo 1.0  Tiene 1 bi' />
 </a>
 <a href='https://youtu.be/ZKiBM46soUg' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/ZKiBM46soUg/mqdefault.jpg' alt='El supuesto sabotaje de Claude' />
-</a>
-<a href='https://youtu.be/x_x_mFskzm0' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/x_x_mFskzm0/mqdefault.jpg' alt='¿Quién revisa el código que escribe la IA?' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
