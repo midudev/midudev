@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/fSaU8cPkoDs' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/fSaU8cPkoDs/mqdefault.jpg' alt='Cada vez le dejamos más cosas a la IA: el código, los tests, los commits… y hasta decidir cómo resol' />
+</a>
 <a href='https://youtu.be/coSqcJmRyHM' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/coSqcJmRyHM/mqdefault.jpg' alt='Amazon lanza Ergo, su IA abierta para programar: ¿mejor que Opus 5.5?' />
 </a>
 <a href='https://youtu.be/AMlfVXmYpFY' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/AMlfVXmYpFY/mqdefault.jpg' alt='Si eres estudiante, guárdate esto para la noche antes de una entrega 📚  Arrastras un archivo y te s' />
-</a>
-<a href='https://youtu.be/udLoWRLlvmg' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/udLoWRLlvmg/mqdefault.jpg' alt='¿Por qué el CEO de Anthropic quiere frenar la IA ahora mismo?' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
