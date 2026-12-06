@@ -5,7 +5,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "update-readme": "node src/index.js"
+    "update-readme": "node src/index.js",
+    "lint": "oxlint"
   },
   "repository": {
     "type": "git",
@@ -23,6 +24,6 @@
   },
   "homepage": "https://github.com/midudev/midudev#readme",
   "devDependencies": {
-    "eslint": "10.12.0"
+    "oxlint": "1.96.0"
   }
 }
