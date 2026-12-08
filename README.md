@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
-<a href='https://youtu.be/fSaU8cPkoDs' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/fSaU8cPkoDs/mqdefault.jpg' alt='Cada vez le dejamos más cosas a la IA: el código, los tests, los commits… y hasta decidir cómo resol' />
+<a href='https://youtu.be/N1U1Sut7KTw' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/N1U1Sut7KTw/mqdefault.jpg' alt='¿La IA acaba de romper la seguridad de Internet?' />
 </a>
-<a href='https://youtu.be/coSqcJmRyHM' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/coSqcJmRyHM/mqdefault.jpg' alt='Amazon lanza Ergo, su IA abierta para programar: ¿mejor que Opus 5.5?' />
+<a href='https://youtu.be/YYQBm_MkNAU' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/YYQBm_MkNAU/mqdefault.jpg' alt='OpenAI y Anthropic avisan de problemas en la criptografía actual' />
 </a>
-<a href='https://youtu.be/AMlfVXmYpFY' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/AMlfVXmYpFY/mqdefault.jpg' alt='Si eres estudiante, guárdate esto para la noche antes de una entrega 📚  Arrastras un archivo y te s' />
+<a href='https://youtu.be/PGE1m3B6QPA' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/PGE1m3B6QPA/mqdefault.jpg' alt='LARAVEL se pasa a RUST y GO. ¿Qué está pasando?' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
