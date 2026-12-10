@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/t1Pfe9jI_Qs' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/t1Pfe9jI_Qs/mqdefault.jpg' alt='La IA ya no quiere responderte, quiere trabajar por ti' />
+</a>
+<a href='https://youtu.be/Tl1Uohc_Rfs' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/Tl1Uohc_Rfs/mqdefault.jpg' alt='La gran promesa de la IA' />
+</a>
 <a href='https://youtu.be/Cqisq1uQvv0' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/Cqisq1uQvv0/mqdefault.jpg' alt='Le pedí a una IA que me investigara y encontró esto' />
-</a>
-<a href='https://youtu.be/_i4xF9gyUWM' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/_i4xF9gyUWM/mqdefault.jpg' alt='¡AWS va a por Vercel y Supabase! Han sacado una nueva versión de Amplify y te da gratis:  → 25 apps' />
-</a>
-<a href='https://youtu.be/XFnkoQScOfA' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/XFnkoQScOfA/mqdefault.jpg' alt='AWS acaba de hacer algo que nadie esperaba' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
