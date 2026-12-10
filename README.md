@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
-<a href='https://youtu.be/N1U1Sut7KTw' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/N1U1Sut7KTw/mqdefault.jpg' alt='¿La IA acaba de romper la seguridad de Internet?' />
+<a href='https://youtu.be/Cqisq1uQvv0' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/Cqisq1uQvv0/mqdefault.jpg' alt='Le pedí a una IA que me investigara y encontró esto' />
 </a>
-<a href='https://youtu.be/YYQBm_MkNAU' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/YYQBm_MkNAU/mqdefault.jpg' alt='OpenAI y Anthropic avisan de problemas en la criptografía actual' />
+<a href='https://youtu.be/_i4xF9gyUWM' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/_i4xF9gyUWM/mqdefault.jpg' alt='¡AWS va a por Vercel y Supabase! Han sacado una nueva versión de Amplify y te da gratis:  → 25 apps' />
 </a>
-<a href='https://youtu.be/PGE1m3B6QPA' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/PGE1m3B6QPA/mqdefault.jpg' alt='LARAVEL se pasa a RUST y GO. ¿Qué está pasando?' />
+<a href='https://youtu.be/XFnkoQScOfA' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/XFnkoQScOfA/mqdefault.jpg' alt='AWS acaba de hacer algo que nadie esperaba' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
