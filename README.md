@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/gCLkgpsOwiw' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/gCLkgpsOwiw/mqdefault.jpg' alt='Hablando de Inteligencia Artificial y Programación: La funa a Alva Majo, Dario Amodei contra Jensen' />
+</a>
+<a href='https://youtu.be/2SoiC4hFZZg' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/2SoiC4hFZZg/mqdefault.jpg' alt='¡Laravel da el salto a Rust y Go! 🤯  Después de 15 años ligado a PHP, el popular framework se expan' />
+</a>
 <a href='https://youtu.be/t1Pfe9jI_Qs' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/t1Pfe9jI_Qs/mqdefault.jpg' alt='La IA ya no quiere responderte, quiere trabajar por ti' />
-</a>
-<a href='https://youtu.be/Tl1Uohc_Rfs' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/Tl1Uohc_Rfs/mqdefault.jpg' alt='La gran promesa de la IA' />
-</a>
-<a href='https://youtu.be/Cqisq1uQvv0' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/Cqisq1uQvv0/mqdefault.jpg' alt='Le pedí a una IA que me investigara y encontró esto' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
