@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/TO0_zpHrlxA' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/TO0_zpHrlxA/mqdefault.jpg' alt='¿Sabías que los modelos de Claude te pueden sabotear?  Se niegan a hacer cierto trabajo: por ejemplo' />
+</a>
 <a href='https://youtu.be/0KrZ3I_rN0A' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/0KrZ3I_rN0A/mqdefault.jpg' alt='Crea agentes de IA desde cero con TypeScript' />
 </a>
 <a href='https://youtu.be/OYqP7NSzPkA' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/OYqP7NSzPkA/mqdefault.jpg' alt='Aviso: crear subagentes con roles especializados y predefinidos es una mala práctica si usas modelos' />
-</a>
-<a href='https://youtu.be/2SoiC4hFZZg' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/2SoiC4hFZZg/mqdefault.jpg' alt='¡Laravel da el salto a Rust y Go! 🤯  Después de 15 años ligado a PHP, el popular framework se expan' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
