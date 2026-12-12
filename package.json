@@ -4,6 +4,9 @@
   "description": "midudev README GitHub profile",
   "main": "index.js",
   "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
   "scripts": {
     "update-readme": "node src/index.js",
     "lint": "oxlint"
