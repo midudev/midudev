@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
-<a href='https://youtu.be/Q33RM7ptsPY' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/Q33RM7ptsPY/mqdefault.jpg' alt='Qué salvajada lo que ha presentado OpenAI. Skydive me ha dejado con la boca abierta.  Manejar con la' />
+<a href='https://youtu.be/Qah8f0vn2sY' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/Qah8f0vn2sY/mqdefault.jpg' alt='¡Este modelo de IA lee tu mente!' />
 </a>
-<a href='https://youtu.be/TO0_zpHrlxA' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/TO0_zpHrlxA/mqdefault.jpg' alt='¿Sabías que los modelos de Claude te pueden sabotear?  Se niegan a hacer cierto trabajo: por ejemplo' />
+<a href='https://youtu.be/Rp8s_dHzjdA' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/Rp8s_dHzjdA/mqdefault.jpg' alt='🚨 Medio millón de tarjetas bancarias potencialmente expuestas en España. Y hemos tardado DOS SEMANA' />
 </a>
-<a href='https://youtu.be/0KrZ3I_rN0A' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/0KrZ3I_rN0A/mqdefault.jpg' alt='Crea agentes de IA desde cero con TypeScript' />
+<a href='https://youtu.be/7txxEiQRqFw' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/7txxEiQRqFw/mqdefault.jpg' alt='¡ChatGPT SkyDive es SALVAJE!' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
