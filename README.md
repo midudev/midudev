@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/G08EfRjMtC4' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/G08EfRjMtC4/mqdefault.jpg' alt='El terrible delito de Alva Majo' />
+</a>
 <a href='https://youtu.be/Qah8f0vn2sY' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/Qah8f0vn2sY/mqdefault.jpg' alt='¡Este modelo de IA lee tu mente!' />
 </a>
 <a href='https://youtu.be/Rp8s_dHzjdA' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/Rp8s_dHzjdA/mqdefault.jpg' alt='🚨 Medio millón de tarjetas bancarias potencialmente expuestas en España. Y hemos tardado DOS SEMANA' />
-</a>
-<a href='https://youtu.be/7txxEiQRqFw' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/7txxEiQRqFw/mqdefault.jpg' alt='¡ChatGPT SkyDive es SALVAJE!' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
