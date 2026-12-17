@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/uS6aX5Pxxrs' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/uS6aX5Pxxrs/mqdefault.jpg' alt='El desastre de IBM: hackean Terraform Cloud y cae 5 días' />
+</a>
+<a href='https://youtu.be/AHDoM6KTTio' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/AHDoM6KTTio/mqdefault.jpg' alt='¿Funado por programar con IA?  Alva Majo ha contado que utilizó Claude Code para desarrollar su últi' />
+</a>
 <a href='https://youtu.be/Zdf4kFHT_PA' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/Zdf4kFHT_PA/mqdefault.jpg' alt='Han vuelto a filtrar mis datos' />
-</a>
-<a href='https://youtu.be/QlDx8JtlNWM' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/QlDx8JtlNWM/mqdefault.jpg' alt='Este vídeo mete miedo al miedo.  Un programador pidió a Skydive de OpenAI que clonase Apple Notes us' />
-</a>
-<a href='https://youtu.be/5GQjVK2wR_I' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/5GQjVK2wR_I/mqdefault.jpg' alt='El futuro de la IA está en buenas manos' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
