@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/NFd6u10Ez50' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/NFd6u10Ez50/mqdefault.jpg' alt='TypeScript no debería ser tan rápido' />
+</a>
 <a href='https://youtu.be/NwxJMG6nn8I' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/NwxJMG6nn8I/mqdefault.jpg' alt='El peligro real del Prompt Injection en Agentes de IA' />
 </a>
 <a href='https://youtu.be/uS6aX5Pxxrs' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/uS6aX5Pxxrs/mqdefault.jpg' alt='El desastre de IBM: hackean Terraform Cloud y cae 5 días' />
-</a>
-<a href='https://youtu.be/AHDoM6KTTio' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/AHDoM6KTTio/mqdefault.jpg' alt='¿Funado por programar con IA?  Alva Majo ha contado que utilizó Claude Code para desarrollar su últi' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
