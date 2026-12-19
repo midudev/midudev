@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/0cEWUld-zhg' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/0cEWUld-zhg/mqdefault.jpg' alt='Anthropic va a nerfear Claude para todos... menos para ellos.  Van a limitar su capacidad para inves' />
+</a>
+<a href='https://youtu.be/6LlnlY19ny8' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/6LlnlY19ny8/mqdefault.jpg' alt='Claude Code usa una API de imágenes sin registrarse' />
+</a>
 <a href='https://youtu.be/NFd6u10Ez50' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/NFd6u10Ez50/mqdefault.jpg' alt='TypeScript no debería ser tan rápido' />
-</a>
-<a href='https://youtu.be/NwxJMG6nn8I' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/NwxJMG6nn8I/mqdefault.jpg' alt='El peligro real del Prompt Injection en Agentes de IA' />
-</a>
-<a href='https://youtu.be/uS6aX5Pxxrs' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/uS6aX5Pxxrs/mqdefault.jpg' alt='El desastre de IBM: hackean Terraform Cloud y cae 5 días' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
