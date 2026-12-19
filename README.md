@@ -27,7 +27,7 @@
   <img width='30%' src='https://img.youtube.com/vi/0cEWUld-zhg/mqdefault.jpg' alt='Anthropic va a nerfear Claude para todos... menos para ellos.  Van a limitar su capacidad para inves' />
 </a>
 <a href='https://youtu.be/6LlnlY19ny8' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/6LlnlY19ny8/mqdefault.jpg' alt='Claude Code usa una API de imágenes sin registrarse' />
+  <img width='30%' src='https://img.youtube.com/vi/6LlnlY19ny8/mqdefault.jpg' alt='Claude Code se ha creado una cuenta él solo' />
 </a>
 <a href='https://youtu.be/NFd6u10Ez50' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/NFd6u10Ez50/mqdefault.jpg' alt='TypeScript no debería ser tan rápido' />
