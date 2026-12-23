@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/NIF_Wiexz4c' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/NIF_Wiexz4c/mqdefault.jpg' alt='¡Nuevo modelo Opus de Anthropic! Regalazo de Navidad...  Y mira lo que es capaz de hacer: esto NO es' />
+</a>
 <a href='https://youtu.be/1AcIFwhkWhM' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/1AcIFwhkWhM/mqdefault.jpg' alt='Es MUCHO peor de lo que pensaba… (Renfe, DGT, Hacienda)' />
 </a>
 <a href='https://youtu.be/q3SOAWtNSu0' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/q3SOAWtNSu0/mqdefault.jpg' alt='OpenAI tiene un nuevo modelo... y no puedes usarlo' />
-</a>
-<a href='https://youtu.be/k2YUvrvLItk' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/k2YUvrvLItk/mqdefault.jpg' alt='¡Nuevo lenguaje de programación: Rattle! 🐍  Es de Anthropic, los creadores de Claude.  Cada función' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
