@@ -9,7 +9,7 @@
   },
   "scripts": {
     "update-readme": "node src/index.js",
-    "lint": "oxlint"
+    "lint": "bun lint --no-script"
   },
   "repository": {
     "type": "git",
@@ -27,6 +27,5 @@
   },
   "homepage": "https://github.com/midudev/midudev#readme",
   "devDependencies": {
-    "oxlint": "1.96.0"
   }
 }
