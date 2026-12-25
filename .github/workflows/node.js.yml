@@ -4,9 +4,10 @@ on:
   push:
     branches:
       - master
+    paths: ['src/**', 'pnpm-lock.yaml', 'package.json', '.github/workflows/node.js.yml']
   workflow_dispatch:
   schedule:
-    - cron: "0 */4 * * *"
+    - cron: "17 6,18 * * *"
 
 concurrency:
   group: update-readme
@@ -17,30 +18,36 @@ permissions:
 
 jobs:
   update-readme:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     timeout-minutes: 5
 
     steps:
-    - uses: actions/checkout@v7
-
-    - uses: pnpm/action-setup@v6
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
-        version: 10
+        persist-credentials: false
+    - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      with:
+        version: 10.34.10
 
-    - uses: actions/setup-node@v7
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
       with:
         node-version: '24'
         cache: 'pnpm'
 
-    - run: pnpm install --frozen-lockfile
+    - run: pnpm install --frozen-lockfile --ignore-scripts
 
     - run: pnpm run update-readme
       env:
         YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
 
-    - run: |
+    - name: Publish changes to the profile
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
         git config user.name midudev
         git config user.email miduga@gmail.com
         git add README.md
-        git diff --quiet && git diff --staged --quiet || git commit -m "[bot] Update README with latest info"
+        git diff --staged --quiet && exit 0
+        git commit -m "[bot] Update README with latest info"
+        gh auth setup-git --hostname github.com
         git push origin master
