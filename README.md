@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/VRpBVit33pI' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/VRpBVit33pI/mqdefault.jpg' alt='🩸 Blood: el nuevo lenguaje de programación de los creadores de OpenCode.  Lleva una semana publicad' />
+</a>
+<a href='https://youtu.be/2El36Mm0i5I' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/2El36Mm0i5I/mqdefault.jpg' alt='Claude te espía + React usará Rust + nuevo lenguaje: Blood + modelo abierto al nivel Opus 5.5' />
+</a>
 <a href='https://youtu.be/LJXDQSw6bw0' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/LJXDQSw6bw0/mqdefault.jpg' alt='Google le cobrará a ChatGPT y Claude por entrar a tu Gmail' />
-</a>
-<a href='https://youtu.be/3wDUXnPCETg' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/3wDUXnPCETg/mqdefault.jpg' alt='¡El Claude Code de los hackers!  Un agente de IA de código abierto creado para encontrar vulnerabili' />
-</a>
-<a href='https://youtu.be/3oZgQfKyVsI' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/3oZgQfKyVsI/mqdefault.jpg' alt='Anthropic limita a Claude (menos para ellos)' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
