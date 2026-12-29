@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/VFamaT0uaH8' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/VFamaT0uaH8/mqdefault.jpg' alt='¡Han hackeado a Google!' />
+</a>
+<a href='https://youtu.be/_yxRkmcomOk' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/_yxRkmcomOk/mqdefault.jpg' alt='Bun quiere sustituir a todas tus herramientas' />
+</a>
 <a href='https://youtu.be/VRpBVit33pI' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/VRpBVit33pI/mqdefault.jpg' alt='🩸 Blood: el nuevo lenguaje de programación de los creadores de OpenCode.  Lleva una semana publicad' />
-</a>
-<a href='https://youtu.be/2El36Mm0i5I' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/2El36Mm0i5I/mqdefault.jpg' alt='Claude te espía + React usará Rust + nuevo lenguaje: Blood + modelo abierto al nivel Opus 5.5' />
-</a>
-<a href='https://youtu.be/LJXDQSw6bw0' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/LJXDQSw6bw0/mqdefault.jpg' alt='Google le cobrará a ChatGPT y Claude por entrar a tu Gmail' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
