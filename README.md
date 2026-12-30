@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
-<a href='https://youtu.be/VFamaT0uaH8' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/VFamaT0uaH8/mqdefault.jpg' alt='¡Han hackeado a Google!' />
+<a href='https://youtu.be/ZQxPYUu-qSI' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/ZQxPYUu-qSI/mqdefault.jpg' alt='Blood: el lenguaje que quiere superar a Rust' />
 </a>
-<a href='https://youtu.be/_yxRkmcomOk' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/_yxRkmcomOk/mqdefault.jpg' alt='Bun quiere sustituir a todas tus herramientas' />
+<a href='https://youtu.be/L9H8skOptJs' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/L9H8skOptJs/mqdefault.jpg' alt='🚨 ¡Han hackeado a Google! Y se han llevado código de dos de sus modelos de IA: Gemini 4 Hydrogen y' />
 </a>
-<a href='https://youtu.be/VRpBVit33pI' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/VRpBVit33pI/mqdefault.jpg' alt='🩸 Blood: el nuevo lenguaje de programación de los creadores de OpenCode.  Lleva una semana publicad' />
+<a href='https://youtu.be/U0D5X1IGU9w' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/U0D5X1IGU9w/mqdefault.jpg' alt='Lo que escondía Claude es peor de lo que crees' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
