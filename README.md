@@ -23,14 +23,14 @@
 
 ### 📹 Últimos vídeos en mi [canal de Youtube](https://youtube.com/midudev?sub_confirmation=1)
 
+<a href='https://youtu.be/yGKnYwNc-3I' target='_blank'>
+  <img width='30%' src='https://img.youtube.com/vi/yGKnYwNc-3I/mqdefault.jpg' alt='China presenta una gráfica con 96 GB (y nadie sabe el precio)' />
+</a>
 <a href='https://youtu.be/iv68bzsBIoI' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/iv68bzsBIoI/mqdefault.jpg' alt='Hacienda ha vuelto a filtrar datos (y ahora es peor)' />
 </a>
 <a href='https://youtu.be/Wtf13FBNiws' target='_blank'>
   <img width='30%' src='https://img.youtube.com/vi/Wtf13FBNiws/mqdefault.jpg' alt='Windows lleva 13 años frenando tu SSD' />
-</a>
-<a href='https://youtu.be/ZQxPYUu-qSI' target='_blank'>
-  <img width='30%' src='https://img.youtube.com/vi/ZQxPYUu-qSI/mqdefault.jpg' alt='Blood: el lenguaje que quiere superar a Rust' />
 </a>
 
 ### 📹 Últimos vídeos en mi [canal secundario de Youtube](https://youtube.com/midulive?sub_confirmation=1)
